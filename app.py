@@ -5,7 +5,7 @@ from hx import LENGTHS, TUBE_SIZES, best_passes, lmtd
 
 st.set_page_config(page_title="Heat Exchanger Designer", layout="wide")
 st.title("Shell-and-Tube Heat Exchanger Designer")
-st.write("Built by Marc Ginso · sizes a water-cooled shell-and-tube exchanger "
+st.write("Built by Marc Akio · sizes a water-cooled shell-and-tube exchanger "
          "and compares 12 tube sizes and lengths.")
 
 # ---- Inputs (sidebar) ----
