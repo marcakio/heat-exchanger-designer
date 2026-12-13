@@ -13,4 +13,4 @@ Built from my first-year Chemical Engineering design project (benzoic acid plant
 pip install -r requirements.txt
 streamlit run app.py
 
-Built by Marc Ginso
+Built by Marc Akio 
